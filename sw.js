@@ -1,5 +1,5 @@
 /* كاكيبو — كاش أوفلاين */
-var CACHE = 'kakeibo-v2';
+var CACHE = 'kakeibo-v3';
 
 var ASSETS = [
   './',
